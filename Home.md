@@ -17,14 +17,18 @@ I'll guide you through this method step by step.
 
 
 Step 1️⃣ - Set up your RN project
+
+
 Start by creating your RN project using Expo CLI:
 
-
 `npx create-expo-app NavigationScreen`
+
 
 Then, install the necessary navigation packages:
 
 `npm install @react-navigation/native`
+
+`npm install @react-navigation/native-stack`
 
 
 
@@ -99,8 +103,8 @@ export default function ScreensScreen({ navigation }) {
         onPress={() => navigation.navigate("Hello")}
       />
       <Button
-        title="Go to Goodbye"
-        onPress={() => navigation.navigate("Goodbye")}
+        title="Go to GoodBye"
+        onPress={() => navigation.navigate("GoodBye")}
       />
       {/* 
       //For other page
